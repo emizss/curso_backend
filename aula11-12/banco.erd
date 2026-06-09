@@ -1,0 +1,292 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 2000,
+    "height": 2000,
+    "scrollTop": -4,
+    "scrollLeft": -2,
+    "zoomLevel": 1,
+    "show": 431,
+    "database": 16,
+    "databaseName": "lojinha",
+    "canvasType": "settings",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "GyHEH5ELZv6v9OvW3X0Wp"
+    ],
+    "relationshipIds": [],
+    "indexIds": [
+      "Wm3QRx--wUqZy95O-lkYN"
+    ],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "svpggPbLS-I3pLREiN0aC": {
+        "id": "svpggPbLS-I3pLREiN0aC",
+        "name": "",
+        "comment": "",
+        "columnIds": [],
+        "seqColumnIds": [],
+        "ui": {
+          "x": 200,
+          "y": 100,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1776952756955,
+          "createAt": 1776952756955
+        }
+      },
+      "KarVVkrMo9keQdPoXZd8l": {
+        "id": "KarVVkrMo9keQdPoXZd8l",
+        "name": "produto",
+        "comment": "",
+        "columnIds": [
+          "Pa0DrZyJoeosi8s64GmTO"
+        ],
+        "seqColumnIds": [
+          "Pa0DrZyJoeosi8s64GmTO"
+        ],
+        "ui": {
+          "x": 200,
+          "y": 100,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1776952862635,
+          "createAt": 1776952798015
+        }
+      },
+      "GyHEH5ELZv6v9OvW3X0Wp": {
+        "id": "GyHEH5ELZv6v9OvW3X0Wp",
+        "name": "produto",
+        "comment": "",
+        "columnIds": [
+          "M9nEV2ON5jfVHJwxjc2Qy",
+          "XdJhVKq5fThFeriGtP1if",
+          "lltsRgT_AORMZaXhup-9t",
+          "gqxjdHKwXDJwsN3G78tkP",
+          "eCpJvOipoIKczcstqtzqG",
+          "e6z06tArv59NVp8a_ROai"
+        ],
+        "seqColumnIds": [
+          "M9nEV2ON5jfVHJwxjc2Qy",
+          "XdJhVKq5fThFeriGtP1if",
+          "lltsRgT_AORMZaXhup-9t",
+          "gqxjdHKwXDJwsN3G78tkP",
+          "eCpJvOipoIKczcstqtzqG",
+          "e6z06tArv59NVp8a_ROai"
+        ],
+        "ui": {
+          "x": 201,
+          "y": 100,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": "#673AB7"
+        },
+        "meta": {
+          "updateAt": 1776953861198,
+          "createAt": 1776953044921
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "Pa0DrZyJoeosi8s64GmTO": {
+        "id": "Pa0DrZyJoeosi8s64GmTO",
+        "tableId": "KarVVkrMo9keQdPoXZd8l",
+        "name": "id_prod",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1776953010561,
+          "createAt": 1776952800424
+        }
+      },
+      "M9nEV2ON5jfVHJwxjc2Qy": {
+        "id": "M9nEV2ON5jfVHJwxjc2Qy",
+        "tableId": "GyHEH5ELZv6v9OvW3X0Wp",
+        "name": "id_prod",
+        "comment": "",
+        "dataType": "bigserial",
+        "default": "",
+        "options": 2,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1776953924312,
+          "createAt": 1776953052338
+        }
+      },
+      "XdJhVKq5fThFeriGtP1if": {
+        "id": "XdJhVKq5fThFeriGtP1if",
+        "tableId": "GyHEH5ELZv6v9OvW3X0Wp",
+        "name": "nome",
+        "comment": "",
+        "dataType": "varchar",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1776953132043,
+          "createAt": 1776953081522
+        }
+      },
+      "lltsRgT_AORMZaXhup-9t": {
+        "id": "lltsRgT_AORMZaXhup-9t",
+        "tableId": "GyHEH5ELZv6v9OvW3X0Wp",
+        "name": "preco",
+        "comment": "",
+        "dataType": "double precision",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 90,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1776953475191,
+          "createAt": 1776953139179
+        }
+      },
+      "gqxjdHKwXDJwsN3G78tkP": {
+        "id": "gqxjdHKwXDJwsN3G78tkP",
+        "tableId": "GyHEH5ELZv6v9OvW3X0Wp",
+        "name": "categoria",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1776953204968,
+          "createAt": 1776953155075
+        }
+      },
+      "eCpJvOipoIKczcstqtzqG": {
+        "id": "eCpJvOipoIKczcstqtzqG",
+        "tableId": "GyHEH5ELZv6v9OvW3X0Wp",
+        "name": "cod_barra",
+        "comment": "unique",
+        "dataType": "char",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1776953939168,
+          "createAt": 1776953294830
+        }
+      },
+      "e6z06tArv59NVp8a_ROai": {
+        "id": "e6z06tArv59NVp8a_ROai",
+        "tableId": "GyHEH5ELZv6v9OvW3X0Wp",
+        "name": "data_cadastro",
+        "comment": "",
+        "dataType": "timestamp with time zone",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 76,
+          "widthComment": 60,
+          "widthDataType": 140,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1776953918414,
+          "createAt": 1776953861198
+        }
+      }
+    },
+    "relationshipEntities": {},
+    "indexEntities": {
+      "Wm3QRx--wUqZy95O-lkYN": {
+        "id": "Wm3QRx--wUqZy95O-lkYN",
+        "name": "cod_barra",
+        "tableId": "GyHEH5ELZv6v9OvW3X0Wp",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1776954231367,
+          "createAt": 1776954168984
+        }
+      },
+      "1uUnFM-MQv0Ne0X9wgIfp": {
+        "id": "1uUnFM-MQv0Ne0X9wgIfp",
+        "name": "",
+        "tableId": "GyHEH5ELZv6v9OvW3X0Wp",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1776954171976,
+          "createAt": 1776954171976
+        }
+      }
+    },
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}
